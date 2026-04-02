@@ -1,0 +1,58 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-basis: 250px;
+  flex-grow: 1;
+  margin: 10px;
+  padding: 20px;
+  background-color: #F3EFE9;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  font-size: 20px;
+}
+Et pour tes sections de texte en dessous
+
+Comme ce ne sont plus des .card, tu peux les laisser simples, ou leur donner une autre classe, par exemple :
+
+<div class="text-box">
+  ...
+</div>
+
+et dans un fichier CSS :
+
+.text-box {
+  background-color: #F3EFE9;
+  padding: 20px;
+  margin: 20px auto;
+}
+Résumé
+
+Le bug principal est :
+
+tu n’as pas séparé la grille des cartes du reste du contenu
+
+Donc :
+
+ferme </div> après ta 4e carte
+garde .card seulement pour les cartes image
+mets “Guides personnalisés”, “Exemple de guide” et “Conseil d’image” dans des blocs séparés
+
+Colle-moi la section complète qui commence à <div class="cards"> et finit à “Conseil d’image”, et je te la corrige ligne par ligne.

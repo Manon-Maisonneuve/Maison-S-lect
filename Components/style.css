@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+@import url("text-box.css");
+@import url("banner.css");
+@import url("card.css");
+@import url("header.css");
+@import url("footer.css");
+@import url("header.css");
+@import url("button.css");
+
+body {
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: #BFEEBF;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: 'Georgia', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+.text-box {
+  background-color: #F3EFE9;
+  padding: 20px;
+  margin: 20px auto;
+}
+.info-box {
+  background-color: #F3EFE9;
+  width: 650px;
+  margin: 30px auto;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+}
+.info-box h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.info-box p {
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
